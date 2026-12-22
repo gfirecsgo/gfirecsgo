@@ -70,7 +70,7 @@ Laboratório de validação de estratégias XAUUSD para MetaTrader 5, com backte
 
 ### Contribuições open source
 
-- **Folio:** tradução completa para português brasileiro, com 2.580 textos e CI verde, em revisão no [PR #433](https://github.com/Sall25/folio/pull/433).
+- **Folio:** tradução completa para português brasileiro, com 2.580 textos e CI verde, mergeado no [PR #433](https://github.com/Sall25/folio/pull/433).
 - **Folio:** script de typecheck e documentação, mergeado no [PR #400](https://github.com/Sall25/folio/pull/400).
 
 ---
