@@ -111,3 +111,5 @@ Ferramenta open source que encontra negócios locais sem site ou com site fraco 
 **Google IT Support Certificate** `2026` · Desenvolvimento Web, Udemy `2021`
 
 📍 Brasileiro na Europa · Remoto para Brasil e Europa · 🇧🇷 Português · 🇪🇸 Español · 🇬🇧 English
+
+🎥 Vídeos dos projetos no [TikTok](https://www.tiktok.com/@gfirecsgo)
