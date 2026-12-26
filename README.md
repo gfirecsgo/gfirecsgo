@@ -114,4 +114,4 @@ Ferramenta open source que encontra negócios locais sem site ou com site fraco 
 
 🎥 Vídeos dos projetos no [TikTok](https://www.tiktok.com/@gfirecsgo)
 
-<!-- perfil atualizado em coautoria -->
+<!-- perfil atualizado em coautoria real -->
