@@ -50,6 +50,18 @@
 
 ## 🚀 Projetos em destaque
 
+### [HMWEB Agent Tower](https://github.com/gfirecsgo/hmweb-agent-tower) — agentes de IA em um prédio 3D
+
+Escritório virtual open source onde cada funcionário é um agente de IA: você vê quem trabalha, quem espera sua aprovação e o que foi entregue, com revisão antes de publicar e decisão humana no comando.
+
+`TypeScript` · `Three.js` · `Agentes de IA` · `Open Source`
+
+### [SetupPassport](https://github.com/gfirecsgo/setup-passport) — recupere seu setup de IA sem guardar segredo
+
+CLI open source que registra ferramentas, agentes, skills, MCPs e nomes de variáveis do seu ambiente de desenvolvimento, sem copiar senhas, tokens ou valores de `.env`. Formatou o PC, ele mostra o que falta para montar tudo de novo.
+
+`Node.js` · `CLI` · `Open Source` · `Segurança`
+
 ### [CAP Baleares](https://capbaleares.es) — simulador de exames CAP e ADR
 
 Plataforma de estudo para motoristas profissionais na Espanha, com exames reais, teste grátis sem cadastro e pagamento único, sem renovação automática.
