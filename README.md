@@ -81,11 +81,11 @@ Laboratório de validação de estratégias XAUUSD para MetaTrader 5, com backte
 
 `C#` · `MetaTrader 5` · `Backtesting` · `Open Source`
 
-### [Radar de Negócios](https://github.com/gfirecsgo/radar-de-negocios) — ache clientes sem site no bairro
+### Radar de Negócios — ache clientes sem site no bairro
 
-Ferramenta open source que encontra negócios locais sem site ou com site fraco por nicho, bairro e raio, organiza contatos e status, gera mensagem de WhatsApp com limite diário e monta uma prévia de site para mandar ao cliente.
+Ferramenta da HMWEB que encontra negócios locais sem site ou com site fraco por nicho, bairro e raio, organiza contatos e status, gera mensagem de WhatsApp com limite diário e monta uma prévia de site para mandar ao cliente.
 
-`TypeScript` · `Next.js` · `Google Places` · `Supabase` · `Open Source`
+`TypeScript` · `Next.js` · `Google Places` · `Supabase`
 
 ### Contribuições open source
 
