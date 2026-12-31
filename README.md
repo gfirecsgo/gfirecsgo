@@ -63,6 +63,12 @@ CLI open source que registra ferramentas, agentes, skills, MCPs e nomes de vari�
 
 `Node.js` · `CLI` · `Open Source` · `Segurança`
 
+### [Vigia](https://vigia-production-37bc3237.up.railway.app/) — bot brasileiro para servidores do Discord
+
+Bot com painel em português para receber membros, moderar e organizar comunidades: boas-vindas, AutoMod, níveis, tickets, sorteios, voz e modelos prontos de servidor. Tem plano grátis e Premium por servidor; as funções de IA estão em desenvolvimento.
+
+`TypeScript` · `Discord` · `Automação` · `Produto digital`
+
 ### [CAP Baleares](https://capbaleares.es) — simulador de exames CAP e ADR
 
 Plataforma de estudo para motoristas profissionais na Espanha, com exames reais, teste grátis sem cadastro e pagamento único, sem renovação automática.
